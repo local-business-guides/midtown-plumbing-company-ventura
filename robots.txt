@@ -1,3 +1,4 @@
 User-agent: *
 Allow: /
 Sitemap: https://local-business-guides.github.io/midtown-plumbing-company-ventura/sitemap.xml
+Sitemap: https://local-business-guides.github.io/midtown-plumbing-company-ventura/news-sitemap.xml

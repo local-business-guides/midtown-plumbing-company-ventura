@@ -27,6 +27,9 @@
 - [utility potholing ventura for Planned Digging](https://local-business-guides.github.io/midtown-plumbing-company-ventura/utility-potholing-ventura/): Utility potholing ventura helps clarify buried lines before a repair or dig in Ventura. Call Midtown Plumbing Company to discuss your site and timing.
 - [potholing services ventura county for Site Planning](https://local-business-guides.github.io/midtown-plumbing-company-ventura/potholing-services-ventura-county/): Potholing services ventura county can help check a buried line before site work. Call Midtown Plumbing Company to talk through your Ventura County project.
 
+## Newsroom
+- [Ventura Property Owners Can Read Midtown Plumbing’s New Guide and Watch Its Video](https://local-business-guides.github.io/midtown-plumbing-company-ventura/news/2026-12-10-ventura-property-owners-can-read-midtown-plumbing/): Midtown Plumbing Company has published a Ventura plumbing guide and a related YouTube video for local residents and property owners. (2026-12-10)
+
 ## Pages
 - [Plumber in Ventura, California](https://local-business-guides.github.io/midtown-plumbing-company-ventura/): From drain cleaning to urgent plumbing repairs, our Ventura team is ready to help keep your home or property working. Call +1805-765-3995.
 - [About Midtown Plumbing Company](https://local-business-guides.github.io/midtown-plumbing-company-ventura/about/): About Midtown Plumbing Company, Ventura.
@@ -34,3 +37,4 @@
 
 ## Optional
 - [Sitemap](https://local-business-guides.github.io/midtown-plumbing-company-ventura/sitemap.xml)
+- [News RSS feed](https://local-business-guides.github.io/midtown-plumbing-company-ventura/news/rss.xml)
